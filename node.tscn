@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cx63h6gyuqq1r"]
+
+[node name="Menu" type="Node" unique_id=379109705]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1954377976]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.25637892, 0.53632563, 0.48152912, 1)
+metadata/_edit_lock_ = true
+
+[node name="Label" type="Label" parent="." unique_id=629813598]
+offset_left = 340.0
+offset_top = 164.0
+offset_right = 380.0
+offset_bottom = 187.0
+theme_override_font_sizes/font_size = 90
+text = "GANASTE"
+
+[node name="Button" type="Button" parent="." unique_id=2020575104]
+offset_left = 420.0
+offset_top = 380.0
+offset_right = 700.0
+offset_bottom = 492.0
+text = "REINTENTAR"
